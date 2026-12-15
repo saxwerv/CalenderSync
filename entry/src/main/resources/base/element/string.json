@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "label"
+    },
+    {
+      "name": "mic_permission_reason",
+      "value": "用于语音输入日程描述，识别后写入日历"
+    },
+    {
+      "name": "calendar_permission_reason",
+      "value": "用于将 iPhone 同步过来的日程写入本机系统日历"
+    }
+  ]
+}
